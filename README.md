@@ -1,2 +1,63 @@
-# docb
-DOCB Pro – RC beam design (ACI CODE-318-25): download page
+# DOCB Pro
+
+**Reinforced concrete beam design to ACI CODE-318-25, for Android and Windows.**
+
+[**Download the latest version**](https://github.com/ahmedelshaibani-art/docb/releases/latest) · [Arabic page | الصفحة العربية](https://ahmedelshaibani-art.github.io/docb/) · [Privacy policy](https://ahmedelshaibani-art.github.io/docb/privacy/)
+
+<p>
+<img src="img/input.webp" width="31%" alt="Input screen: units, section, materials and loads">
+<img src="img/section.webp" width="31%" alt="Result: 8 bars of 25 mm in two layers, with the section drawn to scale">
+<img src="img/steps.webp" width="31%" alt="Calculation steps with equations and ACI 318-25 clauses">
+</p>
+
+<img src="img/windows.webp" width="95%" alt="DOCB Pro on Windows">
+
+## Features
+
+- Rectangular, T and I sections, singly or doubly reinforced.
+- Tension bars in up to 3 layers, with a check that they fit and of the clear spacing between them.
+- One effective depth d everywhere: the centroid of the bars as arranged.
+- Design strength φMn by strain compatibility, with φ from the strain at the extreme tension layer.
+- Analysis of a given section: type the bars you have and read φMn.
+- Full shear design: φVc, Vs, Av/s, minimum stirrups and maximum spacing.
+- Every step shown: equation, numbers, result and ACI 318-25 clause.
+- Calculation report saved as PDF, A4 or Letter.
+- SI and US customary units. Works offline, no ads.
+
+## Install
+
+| System | File | Note |
+|---|---|---|
+| Android 7.0 or later | `DOCB-Pro-x.y.z.apk` | Allow "install unknown apps" when Android asks |
+| Windows 10 or 11, 64-bit | `DOCB-Pro-Setup-x.y.z.exe` | The installer is not code-signed yet: if SmartScreen appears, choose **More info**, then **Run anyway** |
+| Windows, from Microsoft | [Microsoft Store](https://apps.microsoft.com/detail/9NLF4S9BSFF8) | Signed by Microsoft |
+
+Full 3-day free trial on each device, then an annual subscription.
+
+---
+
+<div dir="rtl">
+
+## بالعربية
+
+**DOCB Pro برنامج لتصميم الجسور الخرسانية المسلحة وفق ACI CODE-318-25، يعمل على أندرويد وWindows.**
+
+- مقاطع مستطيلة وT وI، بتسليح مفرد أو مزدوج.
+- حديد الشد في طبقة واحدة إلى 3 طبقات، مع التحقق من اتساع القضبان والمسافة الصافية بينها.
+- عمق فعّال واحد d في كل الحسابات، محسوب من مركز القضبان حسب ترتيبها الفعلي.
+- مقاومة العزم التصميمية φMn بتوافق الانفعالات (strain compatibility).
+- تحليل مقطع قائم: أدخل عدد القضبان واقرأ φMn.
+- تصميم القص كاملاً، مع أدنى تسليح وأقصى تباعد للأتاري.
+- كل خطوة ظاهرة: المعادلة والأرقام والنتيجة ورقم بند الكود.
+- تقرير حسابات بصيغة PDF.
+- وحدات SI وUS، ويعمل بلا إنترنت وبلا إعلانات.
+
+**التنزيل:** من [صفحة الإصدارات](https://github.com/ahmedelshaibani-art/docb/releases/latest). تجربة كاملة مجانية لمدة 3 أيام على كل جهاز، ثم اشتراك سنوي.
+
+</div>
+
+---
+
+DOCB Pro is a design aid; results must be checked by a qualified structural engineer.
+
+This repository holds the download page and the releases. The source code is not published. © 2026 Eng. Ahmed AbdulElah AbdulJaleel Alshaibani. All rights reserved. Contact: ahmedelshaibani@gmail.com
