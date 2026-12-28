@@ -21,6 +21,7 @@
 - Analysis of a given section: type the bars you have and read φMn.
 - Full shear design: φVc, Vs, Av/s, minimum stirrups and maximum spacing.
 - Every step shown: equation, numbers, result and ACI 318-25 clause.
+- Detailing tab: 13 cards with beam dimensions and reinforcement details to ACI 318-25, with drawings and clause numbers.
 - Calculation report saved as PDF, A4 or Letter.
 - SI and US customary units. Works offline, no ads.
 
@@ -28,8 +29,8 @@
 
 | System | File | Note |
 |---|---|---|
-| Android 7.0 or later | [**DOCB-Pro-1.0.26.apk**](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.26/DOCB-Pro-1.0.26.apk) (7 MB) | Allow "install unknown apps" when Android asks |
-| Windows 10 or 11, 64-bit | [**DOCB-Pro-Setup-1.0.26.exe**](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.26/DOCB-Pro-Setup-1.0.26.exe) (116 MB) | The installer is not code-signed yet: if SmartScreen appears, choose **More info**, then **Run anyway** |
+| Android 7.0 or later | [**DOCB-Pro-1.0.27.apk**](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.27/DOCB-Pro-1.0.27.apk) (7 MB) | Allow "install unknown apps" when Android asks |
+| Windows 10 or 11, 64-bit | [**DOCB-Pro-Setup-1.0.27.exe**](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.27/DOCB-Pro-Setup-1.0.27.exe) (116 MB) | The installer is not code-signed yet: if SmartScreen appears, choose **More info**, then **Run anyway** |
 | Windows, from Microsoft | [Microsoft Store](https://apps.microsoft.com/detail/9NLF4S9BSFF8) | Signed by Microsoft |
 
 Full 3-day free trial on each device, then an annual subscription.
@@ -49,10 +50,11 @@ Full 3-day free trial on each device, then an annual subscription.
 - تحليل مقطع قائم: أدخل عدد القضبان واقرأ φMn.
 - تصميم القص كاملاً، مع أدنى تسليح وأقصى تباعد للأتاري.
 - كل خطوة ظاهرة: المعادلة والأرقام والنتيجة ورقم بند الكود.
+- تبويب Detailing: 13 بطاقة لأبعاد الجسور وتفاصيل التسليح وفق ACI 318-25، مع الرسوم وأرقام البنود.
 - تقرير حسابات بصيغة PDF.
 - وحدات SI وUS، ويعمل بلا إنترنت وبلا إعلانات.
 
-**التنزيل المباشر:** [أندرويد (APK)](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.26/DOCB-Pro-1.0.26.apk) · [Windows (EXE)](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.26/DOCB-Pro-Setup-1.0.26.exe)
+**التنزيل المباشر:** [أندرويد (APK)](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.27/DOCB-Pro-1.0.27.apk) · [Windows (EXE)](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.27/DOCB-Pro-Setup-1.0.27.exe)
 
 وكل الإصدارات في [صفحة الإصدارات](https://github.com/ahmedelshaibani-art/docb/releases/latest). تجربة كاملة مجانية لمدة 3 أيام على كل جهاز، ثم اشتراك سنوي.
 
