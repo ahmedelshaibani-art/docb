@@ -24,12 +24,12 @@
 - Calculation report saved as PDF, A4 or Letter.
 - SI and US customary units. Works offline, no ads.
 
-## Install
+## Download and install
 
 | System | File | Note |
 |---|---|---|
-| Android 7.0 or later | `DOCB-Pro-x.y.z.apk` | Allow "install unknown apps" when Android asks |
-| Windows 10 or 11, 64-bit | `DOCB-Pro-Setup-x.y.z.exe` | The installer is not code-signed yet: if SmartScreen appears, choose **More info**, then **Run anyway** |
+| Android 7.0 or later | [**DOCB-Pro-1.0.26.apk**](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.26/DOCB-Pro-1.0.26.apk) (7 MB) | Allow "install unknown apps" when Android asks |
+| Windows 10 or 11, 64-bit | [**DOCB-Pro-Setup-1.0.26.exe**](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.26/DOCB-Pro-Setup-1.0.26.exe) (116 MB) | The installer is not code-signed yet: if SmartScreen appears, choose **More info**, then **Run anyway** |
 | Windows, from Microsoft | [Microsoft Store](https://apps.microsoft.com/detail/9NLF4S9BSFF8) | Signed by Microsoft |
 
 Full 3-day free trial on each device, then an annual subscription.
@@ -52,7 +52,9 @@ Full 3-day free trial on each device, then an annual subscription.
 - تقرير حسابات بصيغة PDF.
 - وحدات SI وUS، ويعمل بلا إنترنت وبلا إعلانات.
 
-**التنزيل:** من [صفحة الإصدارات](https://github.com/ahmedelshaibani-art/docb/releases/latest). تجربة كاملة مجانية لمدة 3 أيام على كل جهاز، ثم اشتراك سنوي.
+**التنزيل المباشر:** [أندرويد (APK)](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.26/DOCB-Pro-1.0.26.apk) · [Windows (EXE)](https://github.com/ahmedelshaibani-art/docb/releases/download/v1.0.26/DOCB-Pro-Setup-1.0.26.exe)
+
+وكل الإصدارات في [صفحة الإصدارات](https://github.com/ahmedelshaibani-art/docb/releases/latest). تجربة كاملة مجانية لمدة 3 أيام على كل جهاز، ثم اشتراك سنوي.
 
 </div>
 
