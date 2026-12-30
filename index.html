@@ -84,6 +84,16 @@ details li{margin:2px 0}
 .price.both{background:var(--navy);border-color:var(--navy)}
 .price.both .what{color:#d8e0ea} .price.both .amt{color:var(--gold)} .price.both .amt small{color:#b7c2cf}
 
+/* ---------- video ---------- */
+.video{padding-top:26px}
+.video h2{text-align:center;margin-bottom:12px}
+.video a{display:block;position:relative;max-width:640px;margin:0 auto;border-radius:16px;overflow:hidden;background:var(--navy);box-shadow:0 10px 26px rgba(14,27,42,.28)}
+.video img{width:100%;height:auto;display:block}
+.video .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(14,27,42,.18);transition:background .12s ease}
+.video a:hover .play,.video a:focus-visible .play{background:rgba(14,27,42,.02)}
+.video .play svg{width:22%;max-width:104px;height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+.video p{text-align:center;color:var(--muted);font-size:15px;margin:10px 0 0}
+
 /* ---------- free file ---------- */
 .free{margin-top:26px;border:2px solid var(--gold);scroll-margin-top:14px}
 .free h2{margin-bottom:6px}.free p{margin-bottom:12px}
@@ -133,6 +143,14 @@ footer{margin-top:36px;background:var(--navy);color:#b7c2cf;text-align:center;pa
 </header>
 
 <main class="wrap">
+
+  <section id="video" class="video">
+    <h2>شاهد <bdi dir="ltr">DOCB Pro</bdi> في دقيقتين</h2>
+    <a href="https://youtu.be/uiLmagNDKrY" target="_blank" rel="noopener" aria-label="تشغيل فيديو DOCB Pro على YouTube">
+      <img src="img/video-en.webp" width="960" height="540" alt="مقدمة فيديو DOCB Pro: تصميم الجسور الخرسانية وفق ACI 318-25">
+      <span class="play"><svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="52" r="50" fill="#f2b233"/><path d="M42 32 76 52 42 72z" fill="#0e1b2a"/></svg></span></a>
+    <p>التعليق الصوتي بالإنجليزية، ويفتح الفيديو في <bdi dir="ltr">YouTube</bdi>.</p>
+  </section>
 
   <section id="aci-beams" class="card free">
     <h2>ملف مجاني: تفاصيل الجسور الخرسانية وفق <bdi dir="ltr">ACI 318-25</bdi></h2>
